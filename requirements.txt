@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+qrcode[pil]
+opencv-python-headless
+python-multipart
+PyJWT
+openai
